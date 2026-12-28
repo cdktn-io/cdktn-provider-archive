@@ -4,7 +4,9 @@
 
 ### ArchiveProvider <a name="ArchiveProvider" id="@cdktn/provider-archive.provider.ArchiveProvider"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/archive/2.8.1/docs archive}.
+- *Implements:* constructs.IConstruct, constructs.IDependable
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/archive/2.8.1/docs | archive}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-archive.provider.ArchiveProvider.Initializer"></a>
 
@@ -50,7 +52,7 @@ Must be unique amongst siblings in the same scope
 
 Alias name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/archive/2.8.1/docs#alias ArchiveProvider#alias}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/archive/2.8.1/docs#alias | ArchiveProvider#alias}
 
 ---
 
@@ -288,7 +290,7 @@ The construct id used in the generated config for the ArchiveProvider to import.
 
 The id of the existing ArchiveProvider that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/archive/2.8.1/docs#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/archive/2.8.1/docs#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -469,7 +471,7 @@ alias: str
 
 Alias name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/archive/2.8.1/docs#alias ArchiveProvider#alias}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/archive/2.8.1/docs#alias | ArchiveProvider#alias}
 
 ---
 
